@@ -11,6 +11,8 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"github.com/mvanhorn/printing-press-library/library/devices/tesla/internal/cliutil"
+	"github.com/mvanhorn/printing-press-library/library/devices/tesla/internal/config"
 	"io"
 	"math"
 	"net/http"
@@ -18,8 +20,6 @@ import (
 	"path/filepath"
 	"sort"
 	"strings"
-	"github.com/mvanhorn/printing-press-library/library/devices/tesla/internal/cliutil"
-	"github.com/mvanhorn/printing-press-library/library/devices/tesla/internal/config"
 	"time"
 )
 

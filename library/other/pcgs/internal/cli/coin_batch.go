@@ -15,9 +15,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/spf13/cobra"
 	"github.com/mvanhorn/printing-press-library/library/other/pcgs/internal/cliutil"
 	"github.com/mvanhorn/printing-press-library/library/other/pcgs/internal/store"
+	"github.com/spf13/cobra"
 )
 
 type inputRow struct {
